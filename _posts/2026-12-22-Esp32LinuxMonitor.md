@@ -2,7 +2,7 @@
 layout: post
 title: "Building a Headless Linux Hardware Monitor with ESP32-C3 and OLED"
 date: 2026-12-22 12:00:00 +0330
-categories: [Linux, Embedded Systems]
+categories: [Project's]
 tags: [linux, ubuntu, debian, esp32, esp32-c3, oled, ssd1306, arduino, uart, hardware-monitoring, homelab]
 description: "A compact standalone Linux hardware monitor built with an ESP32-C3 and SSD1306 OLED, using a serial TTY connection to collect system metrics without installing monitoring agents."
 ---
