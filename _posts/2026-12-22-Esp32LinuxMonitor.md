@@ -19,7 +19,7 @@ I built a compact, standalone hardware monitoring display using an **ESP32-C3 Su
 
 The result is a small physical monitoring dashboard suitable for Linux servers, home labs, and headless systems.
 
-![The completed ESP32-C3 Linux hardware monitor](/assets/img/posts/esp32-linux-monitor/Final.jpg)
+![The completed ESP32-C3 Linux hardware monitor](/assets/img/posts/Esp32LinuxMonitor/Final.jpg)
 _Figure 1: The completed hardware monitor._
 
 ## Project Overview
@@ -62,7 +62,7 @@ The ESP32-C3 is responsible for all display rendering and telemetry calculations
 
 ## Wiring and Circuit Design
 
-<center><img src="/assets/img/posts/esp32-linux-monitor/Wiring.png" alt="Wiring Diagram" width="500  "></center>
+![Wiring Diagram](/assets/img/posts/Esp32LinuxMonitor/Wiring.png)
 
 The SSD1306 display uses the I2C interface.
 
