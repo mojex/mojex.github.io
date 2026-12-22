@@ -4,53 +4,53 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-Hi, I'm **Mojex**, a cybersecurity enthusiast with a strong interest in Security Operations Centers (SOC), Detection Engineering, and Blue Team operations.
+Hi, I'm **Mojex (Mojtaba)** — a SOC Analyst with a background in IT infrastructure, networking, and information security.
 
-Over the past few years, I've been building hands-on experience through personal labs and practical projects, focusing on security monitoring, log analysis, network visibility, and threat detection. I enjoy understanding how systems work internally and designing reliable methods to detect and investigate malicious activity.
+My journey in IT started with network and system administration, where I spent several years working with network infrastructure, firewalls, Linux and Windows environments, monitoring systems, and troubleshooting real-world problems.
 
-My primary areas of interest include:
+Over time, my interests naturally moved toward cybersecurity, particularly security monitoring, log analysis, and incident investigation. Today, I work in the SOC field, focusing on understanding security events, analyzing logs, and improving visibility across infrastructure.
 
-* Security Operations Center (SOC)
-* Splunk Enterprise & Enterprise Security
-* Detection Engineering
-* Threat Hunting
-* Network Security
-* Linux Administration
-* Digital Forensics & Incident Response (DFIR)
-* Hardware Security & Embedded Systems
+I enjoy working at the intersection of infrastructure and security. I believe that understanding how systems and networks actually work is just as important as understanding how to detect threats against them.
 
-I believe the best way to learn cybersecurity is by building, breaking, analyzing, and documenting. That's why this website serves as both my technical notebook and portfolio, where I share lab setups, project documentation, detection ideas, write-ups, and lessons learned.
+## What I Work With
 
-## Current Focus
+My technical background covers several areas of IT and security, including:
 
-Currently, I'm expanding my knowledge in:
+- **Security Operations:** SOC operations, SIEM, security monitoring, log analysis, and incident investigation.
+- **SIEM & Detection:** Splunk Enterprise, Splunk Enterprise Security, detection development, and security data analysis.
+- **Network Security:** Fortinet, MikroTik, network traffic analysis, and secure network infrastructure.
+- **Network Visibility:** Zeek, Suricata, and network security monitoring.
+- **Systems & Infrastructure:** Linux, Windows Server, Active Directory, virtualization, and system hardening.
+- **Infrastructure & Automation:** Proxmox, Docker, Python, Bash, and scripting.
 
-* Splunk Enterprise Security
-* Detection Engineering
-* Threat Hunting methodologies
-* SIEM architecture and log pipelines
-* Security automation
-* Home lab infrastructure
+## Beyond Cybersecurity
 
-## Technologies
+Cybersecurity isn't my only technical interest.
 
-Some of the technologies and tools I frequently work with include:
+I'm also interested in embedded systems, electronics, hardware reverse engineering, and low-level software development. I enjoy exploring how things work beneath the surface, whether it's a network protocol, an operating system, a piece of hardware, or an embedded device.
 
-* Splunk
-* Zeek
-* Suricata
-* Sysmon
-* Linux
-* Proxmox VE
-* Docker
-* Git & GitHub
-* Python
-* Bash
-* Networking technologies
+These interests often lead me to build things outside my day-to-day work, experiment with unfamiliar technologies, and occasionally break things just to understand them better.
 
-## Outside of Security
+## What You'll Find Here
 
-Beyond cybersecurity, I enjoy electronics, embedded systems, hardware reverse engineering, and building practical projects that combine software with hardware.
+This website is my personal engineering notebook and project portfolio.
 
-Thanks for visiting my website. I hope you find something useful here.
+I use it to document things I build, problems I solve, technologies I explore, and lessons I learn along the way.
 
+You'll find projects and write-ups related to:
+
+- Security Operations & Detection Engineering
+- SIEM Architecture & Log Pipelines
+- Network Security Monitoring
+- Linux & Infrastructure Engineering
+- Embedded Systems & Electronics
+- Hardware Experiments & Reverse Engineering
+- Personal Labs and Technical Research
+
+I don't consider myself an expert in everything I write about. Some projects are based on years of experience, while others are simply experiments and things I'm learning for the first time.
+
+I believe the best way to understand technology is to **build it, break it, investigate it, and document what happens.**
+
+That's what this website is about.
+
+**Thanks for stopping by.**
